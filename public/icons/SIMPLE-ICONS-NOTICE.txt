@@ -1,0 +1,2 @@
+React, PostgreSQL, Docker, Render, and Neon icons are sourced from Simple Icons (https://simpleicons.org/), distributed under CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/.
+Brand names and logos belong to their respective owners.
