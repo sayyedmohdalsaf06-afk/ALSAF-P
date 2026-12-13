@@ -1,28 +1,59 @@
-# Alsaf portfolio
+# Syed Mohd Alsaf — Portfolio
 
-This portfolio uses Astro for static pages, TypeScript for content, plain CSS for the theme, and Motion for the desktop hero parallax and project reveal. [DESIGN.md](DESIGN.md) is the brief for building the full portfolio.
+A personal portfolio highlighting my projects, technical interests, and approach to building software.
 
-## Run it locally
+**Live site:** [syed-mohd-alsaf.vercel.app](https://syed-mohd-alsaf.vercel.app)
+
+## About the site
+
+The portfolio brings together selected projects, a technical toolkit, education, and contact information. Project entries include descriptions, technology stacks, and links to available source code or live demos. The interface uses responsive layouts, locally hosted assets, and motion that respects the visitor's reduced-motion preference.
+
+## Technology
+
+- **Astro** for the site and static pages
+- **TypeScript** for structured portfolio content
+- **CSS** for layout, typography, and responsive styles
+- **Motion** for selected animations
+- **Vercel** for deployment
+
+## Run locally
+
+Install Node.js and npm, then run:
 
 ```sh
+git clone https://github.com/sayyedmohdalsaf06-afk/ALSAF-P.git
+cd ALSAF-P
 npm ci
 npm run dev
 ```
 
-Open the URL printed by Astro. Use `npm run check` to check the Astro and TypeScript files, and `npm run build` to generate the deployable site in `dist/`.
+Open the local address printed in the terminal.
 
-## Edit the portfolio
+## Available commands
 
-| Change | Where |
+| Command | Purpose |
 | --- | --- |
-| Colors, fonts, sizes, line heights, borders, and section spacing | [`src/styles/theme.css`](src/styles/theme.css) |
-| Name, intro, bio, education, links, projects, skills, learning, and activities | [`src/content/portfolio.ts`](src/content/portfolio.ts) |
-| Page structure, motion, and Fontshare stylesheet links | [`src/pages/index.astro`](src/pages/index.astro) |
+| `npm run dev` | Start the local development server |
+| `npm run check` | Check Astro and TypeScript files |
+| `npm run build` | Build the static site into `dist/` |
+| `npm run preview` | Preview the production build locally |
 
-The first project in the content file is featured. Replace the working name and project entry when your final content is ready. Set `portrait` to an image URL and alt text to replace the hero monogram. For a local image or résumé, put it in `public/` and reference it from the site root, for example `/portrait.webp`. Learning, activities, and contact appear when you add their content. Adjust the portrait crop with `--portrait-position` in the theme.
+## Project structure
 
-Layout rules live in `src/styles/portfolio.css`. The page loads Clash Display and Satoshi from Fontshare and falls back to system fonts. To change families, update the stylesheet links and font variables.
+```text
+src/
+├── components/       Reusable interface components
+├── content/          Portfolio information and project entries
+├── pages/            Astro pages and page structure
+└── styles/           Theme, layout, and motion styles
+public/
+├── fonts/            Locally hosted fonts and licenses
+├── icons/            Technology icons and attribution
+└── images/           Portfolio images
+```
 
-## Updating the résumé
+Edit `src/content/portfolio.ts` to update projects, skills, links, education, and other portfolio content. The first project in the list is featured. The site uses `public/resume.pdf` when present, or the résumé URL configured in the content file.
 
-Upload your PDF as `public/resume.pdf` and redeploy. The menu and contact footer will link directly to the PDF. Replace the same file for future updates. Until a PDF or résumé URL is available, the footer displays “Résumé · Coming soon”.
+## Contact
+
+Visit the [portfolio](https://syed-mohd-alsaf.vercel.app) for contact details and links to my work.
