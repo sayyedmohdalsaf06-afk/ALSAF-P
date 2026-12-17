@@ -81,6 +81,16 @@ export const portfolio: Portfolio = {
       repositoryUrl: "https://github.com/sayyedmohdalsaf06-afk/SlotSync",
       demoUrl: "https://slotsync-8jzg.onrender.com",
     },
+        {
+      title: "EvalForge",
+      description: "An AI evaluation workspace for testing document-grounded answers and comparing prompts using the same retrieved evidence.",
+      contribution: "Built a RAG workflow that retrieves document passages, runs paired prompt comparisons, and records answers, review grades, response times, token usage, and failures.",
+      status: "Local app · Read-only demo",
+      stack: ["React", "TypeScript", "FastAPI", "PostgreSQL", "pgvector", "Groq"],
+      workflow: ["Import document", "Compare prompts", "Review answers"],
+      repositoryUrl: "https://github.com/sayyedmohdalsaf06-afk/EvalForge",
+      demoUrl: "https://sayyedmohdalsaf06-afk.github.io/EvalForge/",
+    },
   ],
   moreProjects: [
     { title: "NER PathSetu", url: "https://github.com/sayyedmohdalsaf06-afk/NER-PathSetu" },
