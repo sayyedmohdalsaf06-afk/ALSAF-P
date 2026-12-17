@@ -89,7 +89,6 @@ export const portfolio: Portfolio = {
       stack: ["React", "TypeScript", "FastAPI", "PostgreSQL", "pgvector", "Groq"],
       workflow: ["Import document", "Compare prompts", "Review answers"],
       repositoryUrl: "https://github.com/sayyedmohdalsaf06-afk/EvalForge",
-      demoUrl: "https://sayyedmohdalsaf06-afk.github.io/EvalForge/",
     },
   ],
   moreProjects: [
