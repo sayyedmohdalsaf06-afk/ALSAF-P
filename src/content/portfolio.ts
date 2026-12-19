@@ -10,6 +10,7 @@ export interface Project {
   imageAlt?: string;
   repositoryUrl?: string;
   demoUrl?: string;
+  demoLabel?: string;
 }
 
 export interface Activity {
@@ -81,7 +82,18 @@ export const portfolio: Portfolio = {
       repositoryUrl: "https://github.com/sayyedmohdalsaf06-afk/SlotSync",
       demoUrl: "https://slotsync-8jzg.onrender.com",
     },
-        {
+    {
+      title: "TracePilot",
+      description: "An incident investigation prototype that gathers service evidence and turns it into a report an engineer can inspect and review.",
+      contribution: "Built a bounded tool-calling workflow for simulated incidents, connected a local SlotSync endpoint, and added human review and side-by-side evaluation of proposed guidance.",
+      status: "Local prototype · Scripted demo",
+      stack: ["Python", "FastAPI", "PostgreSQL", "React", "TypeScript", "Gemini API"],
+      workflow: ["Collect evidence", "Investigate", "Review findings"],
+      repositoryUrl: "https://github.com/sayyedmohdalsaf06-afk/TracePilot",
+      demoUrl: "https://tracepilot-checkout-lab.praiseworthypitch512.chatgpt.site",
+      demoLabel: "Interactive demo",
+    },
+    {
       title: "EvalForge",
       description: "An AI evaluation workspace for testing document-grounded answers and comparing prompts using the same retrieved evidence.",
       contribution: "Built a RAG workflow that retrieves document passages, runs paired prompt comparisons, and records answers, review grades, response times, token usage, and failures.",
@@ -125,3 +137,4 @@ export const portfolio: Portfolio = {
   ],
   activities: [],
 };
+

@@ -38,7 +38,7 @@ const { project, index } = Astro.props as { project: Project; index: number };
   <p>{project.description}</p>
   <div class="actions">
     {project.repositoryUrl && <a href={project.repositoryUrl} aria-label={`View ${project.title} source on GitHub`}>View source ↗</a>}
-    {project.demoUrl && <a href={project.demoUrl}>Live demo ↗</a>}
+    {project.demoUrl && <a href={project.demoUrl}>{project.demoLabel ?? "Live demo"} ↗</a>}
   </div>
 </article>
 
@@ -52,3 +52,4 @@ const { project, index } = Astro.props as { project: Project; index: number };
     });
   }
 </script>
+
