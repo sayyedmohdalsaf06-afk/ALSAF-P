@@ -337,28 +337,12 @@ html:has(.section-menu[open]) { overflow: hidden; }
 
 .hero-art.hero-art-photo:has(img[src$="alsaf-1440.webp"]) { aspect-ratio: 3 / 4; }
 
-/* Portrait-led opening. The dot screen occupies the garment below the face. */
 .hero .eyebrow {
   font: 850 clamp(.98rem, 1.4vw, 1.2rem)/1.2 Doto, monospace;
   letter-spacing: .035em;
 }
 .project-row h3 { font-family: var(--font-display); font-style: normal; font-weight: 600; letter-spacing: -.06em; }
-.portrait-dots { display: none; }
-@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-  .hero-art-photo:has(img[src$="alsaf-studio.webp"]) .portrait-dots {
-    display: block;
-    position: absolute;
-    inset: 0;
-    pointer-events: none;
-    background: radial-gradient(circle, var(--accent) 1px, transparent 1.45px) 0 0 / 6px 6px;
-    mask-image: var(--silhouette), radial-gradient(circle at var(--pointer-x, 50%) var(--pointer-y, 75%), black, transparent 7rem), linear-gradient(transparent 52%, black 65%);
-    mask-size: 100% 100%;
-    mask-composite: intersect;
-    opacity: 0;
-    transition: opacity .4s ease;
-  }
-  .hero-art-photo:hover .portrait-dots { opacity: .75 !important; }
-}
+.hero-art-photo canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 @media (min-width: 48rem) {
   .hero-grid {
     grid-template-columns: minmax(0, 1fr) minmax(0, .8fr);
