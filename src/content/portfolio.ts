@@ -53,7 +53,7 @@ export const portfolio: Portfolio = {
   fullName: "Syed Mohd Alsaf",
   intro: "I’m interested in software engineering, especially the systems behind the interface.",
   about: "I got into coding because I wanted to take an idea in my head and make something I could hand to someone else and say, “Here, try this.”",
-  education: { degree: "B.Tech in Computer Science and Engineering", college: "Dr. D. Y. Patil Vidyapeeth, Pune", startYear: "2025", graduation: "2029", firstYearCgpa: "8.9" },
+  education: { degree: "B.Tech in Computer Science and Engineering", college: "Dr. D. Y. Patil Vidyapeeth, Pune", startYear: "2025", graduation: "2029", firstYearCgpa: "8.4" },
   experience: [],
   portrait: portraits.hoodie,
   links: {
